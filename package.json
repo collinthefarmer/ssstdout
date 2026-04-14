@@ -3,6 +3,7 @@
   "module": "index.ts",
   "type": "module",
   "private": true,
+  "license": "GPL-3.0-only",
   "scripts": {
     "start": "bun run index.ts",
     "build": "bun build --compile --minify --bytecode --target=bun-linux-x64 index.ts --outfile ssstdout",
