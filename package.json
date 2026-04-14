@@ -1,0 +1,21 @@
+{
+  "name": "ssstdout",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.ts",
+    "build": "bun build --compile --minify --bytecode --target=bun-linux-x64 index.ts --outfile ssstdout",
+    "build-windows": "bun build --compile --minify --bytecode --target=bun-windows-x64 index.ts --outfile ssstdout.exe",
+    "build-mac": "bun build --compile --minify --bytecode --target=bun-darwin-arm64 index.ts --outfile ssstdout"
+  },
+  "bin": {
+    "ssstdout": "index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
